@@ -1,0 +1,25 @@
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Runtime data (regenerated on first boot, contains user PII) ----
+users.json
+activity-logs.json
+
+# ---- Archived legacy files ----
+_archive/
+
+# ---- Logs ----
+*.log
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Editor ----
+.vscode/
+.idea/
+*.swp
+*.swoflappy-scores.json
